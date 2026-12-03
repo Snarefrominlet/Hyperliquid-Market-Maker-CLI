@@ -32,4 +32,4 @@ Built for speed and precision, this tool allows traders to capture spread, provi
 To get started with the latest version of Hyperliquid-Market-Maker-CLI, please visit the releases page to download the pre-compiled binary for your operating system:
 
 👉 **[Download from Releases](../../releases)**
-                                                    
+                                                     
